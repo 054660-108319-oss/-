@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>待辦清單</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📝 我的待辦清單</h1>
+        </header>
+
+        <main>
+            <!-- 輸入區域 -->
+            <div class="input-area">
+                <input 
+                    type="text" 
+                    id="todoInput" 
+                    class="input-field" 
+                    placeholder="輸入新的待辦事項..."
+                    autocomplete="off"
+                >
+                <button id="addBtn" class="add-btn">新增</button>
+            </div>
+
+            <!-- 統計信息 -->
+            <div class="stats">
+                <span>待完成: <strong id="pendingCount">0</strong></span>
+                <span>已完成: <strong id="completedCount">0</strong></span>
+            </div>
+
+            <!-- 篩選按鈕 -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">全部</button>
+                <button class="filter-btn" data-filter="pending">待完成</button>
+                <button class="filter-btn" data-filter="completed">已完成</button>
+            </div>
+
+            <!-- 待辦清單 -->
+            <ul id="todoList" class="todo-list">
+                <!-- 待辦項目會動態插入這裡 -->
+            </ul>
+
+            <!-- 空狀態提示 -->
+            <div id="emptyState" class="empty-state">
+                <p>🎉 沒有待辦事項，享受你的休閒時光！</p>
+            </div>
+
+            <!-- 清空已完成按鈕 -->
+            <div class="action-buttons">
+                <button id="clearBtn" class="clear-btn">清空已完成</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>簡單實用的待辦清單應用</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
